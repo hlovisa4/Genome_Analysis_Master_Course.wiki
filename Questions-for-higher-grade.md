@@ -133,26 +133,18 @@ It is good that the amount of start_codon is the same as stop_codon, and that CD
 I had 206 genes that were not annotated by eggnogmapper, which accounts for roughly 10%. This might be due to the fact that these genes are not in the eggnog database, or there is something wrong with them to make them unable to map to the reference gene. \ 
 
 A method to tackle a lot of unnanotated proteins could be to perform traditional homology searches such as BLAST. 
-I have 0, 
-grep -v [] BRAKER_analysis/braker/braker.gtf 
-(ta alla strukturella gener som inte annoterades som funktionella)
 
-Mapping
-15. What can cause mRNA reads not to map properly to genes in the
-chromosome? Do you expect this to differ between prokaryotic and eukaryotic
-projects?
+Mapping \
+15. What can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic
+projects? \
 Introns can cause mRNA to not map directly to the DNA, which is a larger problem for eukaryotes than prokaryotes as eukaryotes have more introns. 
-16. Why can there be reads that don’t align to genes? How does that relate to the
-type of sequencing data you are mapping?
+16. Why can there be reads that don’t align to genes? How does that relate to the type of sequencing data you are mapping? \
 In my case, I am mapping RNA from the whole genome to the DNA assembly of one chromosome. Therefore, RNA related to genes on other chromosomes will not map to this chromosome of course. 
 
-Expression analysis
-17. What effect and implications does the p-value selection have on the
-expression results?
+Expression analysis \
+17. What effect and implications does the p-value selection have on the expression results? \
 That depends on what threshold we want for a differently expressed protein. Higher p-value would include more genes while a lower p-value would restrict the amount of genes. There is a risk to miss potential genes with a low p-value, but to include too many with a high p-value. 
-18. What is the q-value and how does it differ from the p-value? Which one
-should you use to determine if the result is statistically significant?
-q-value is the false discovery rate (FDR)-adjusted p-value, which describes the expected proportion of false positives among the “significant” genes. I would use q-value to showcase the uncertainty in my results. 
-19. What would you do to increase the statistical power of your expression
-analysis?
+18. What is the q-value and how does it differ from the p-value? Which one should you use to determine if the result is statistically significant? \
+q-value is the false discovery rate (FDR)-adjusted p-value, which describes the expected proportion of false positives among the “significant” genes. I would use q-value to showcase the uncertainty in my results. \
+19. What would you do to increase the statistical power of your expression analysis? \
 I could include more biological samples (the article used more samples from different temperature levels). 
