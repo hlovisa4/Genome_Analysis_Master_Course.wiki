@@ -68,7 +68,7 @@ Around 9%, which is reasonable as we have RNA reads from the whole genome but on
 genome? \
 Using deeptools bamCoverage, I generated .bw files and plotted them using R to get these plots: \
 
-![](https://github.com/hlovisa4/Genome_Analysis_Master_Course/blob/main/Coverage_plot.pdf)
+![](https://github.com/hlovisa4/Genome_Analysis_Master_Course/blob/main/Coverage_plot.png)
 
 I can see that there is a lot more coverage in the first half, but higher coverage peaks in the second half. This can mean that there are certain genes in the second half that are more expressed. \
 28. Do you see big differences between replicates? \
