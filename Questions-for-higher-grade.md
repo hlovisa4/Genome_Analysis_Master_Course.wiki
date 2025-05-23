@@ -68,6 +68,8 @@ Around 9%, which is reasonable as we have RNA reads from the whole genome but on
 genome? \
 Using deeptools bamCoverage, I generated .bw files and plotted them using R to get these plots: \
 
+![](https://github.com/hlovisa4/Genome_Analysis_Master_Course/blob/main/Coverage_plot.pdf)
+
 I can see that there is a lot more coverage in the first half, but higher coverage peaks in the second half. This can mean that there are certain genes in the second half that are more expressed. \
 28. Do you see big differences between replicates? \
 Most of them follow the same pattern with a peak in the beginning and around 3e+06, but sample1 behaves a bit differently with a less prominent peak in the beginning. Sample 1 and 5 also have a much higher coverage at position 3e+06. \
@@ -78,12 +80,15 @@ Read counting \
 indicate that a gene is expressed? \
 
 78% of all genes have an average gene count > 0 so most genes are expressed. However, you may want to increase that threshold to say that the gene count has to be higher due to statistical reasoning and the fact that there could be alignment errors. \
+![](https://github.com/hlovisa4/Genome_Analysis_Master_Course/blob/main/Histogram_read_coverage.png)
 
 Expression analysis \
 31. If your expression results differ from those in the published article, why could it be? \
 Perhaps this particular chromosome that we are working on has some different proportion of upregulated and downregulated genes. \
 32. How do the different samples and replicates cluster together? \
 The heat stressed samples clearly group together and two of the controls sample together, while the third one for some reason is more on its own, but still far away from the heat stressed ones. Below is the result from a PCA on the results from DESeq. \
+
+![](https://github.com/hlovisa4/Genome_Analysis_Master_Course/blob/main/PCA_deseq.png)
 
 33. How did you sort your differential expression results? Why? \
 I ordered the genes by q-value (padj) to extract the most differently expressed genes, adjusting for false positives. \
