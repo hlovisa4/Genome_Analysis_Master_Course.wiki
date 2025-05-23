@@ -1,9 +1,9 @@
 This is the wiki for Lovisa Hambäck's project in the course Genome Analysis spring 2025. The aim of the project was to examine which gene in the moss Niphotrichum japonicum are responsible for its heat stress tolerence, following the article by Zhou et al. (2023): https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1271357/full
 
 Step 1. Preprocessing \
-I started with checking the quality of my illumina reads using FASTQC before and after trimming using trimmomatic. The quality was good before with no positions with quality score below 20, as shown with the high retention rate of the trimming (98.8%). After the trimming, the FASTQC was still excellent, which is reasonable considering not much changed during the trimming (trimmed_{1P/2P}_fastqc.html) https://raw.githubusercontent.com/hlovisa4/Genome_Analysis_Master_Course/refs/heads/main/trimmed_1P_fastqc.html
+I started with checking the quality of my illumina reads using FASTQC before and after trimming using trimmomatic. The quality was good before with no positions with quality score below 20, as shown with the high retention rate of the trimming (98.8%). After the trimming, the FASTQC was still excellent, which is reasonable considering not much changed during the trimming (trimmed_{1P/2P}_fastqc.html) https://github.com/hlovisa4/Genome_Analysis_Master_Course/blob/main/fastqc_results/trimmed_1P_fastqc.html
 
-https://raw.githubusercontent.com/hlovisa4/Genome_Analysis_Master_Course/refs/heads/main/trimmed_2P_fastqc.html
+https://github.com/hlovisa4/Genome_Analysis_Master_Course/blob/main/fastqc_results/trimmed_2P_fastqc.html
 
 Step 2. Genome assembly \
 The Nanopore long-read DNA data was assembled using two different assemblers, Canu and Flye. Quast analysis was performed to determine which assembly to move forward with and the Flye assembly was selected due to lower amounts of contigs (48 vs 107), higher N50 (2069003 vs 864513) and lower L50 (3 vs 6). These results are shown in the directories quast_analysis and quast_analysis_canu in this github. 
