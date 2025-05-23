@@ -40,7 +40,7 @@ Each RNA sample was first aligned to the reference through hisat2, which produce
 | file_1_file_1_g1905  | 36326.326 | 4.27996        | 0.523662  | 8.17314  | 3.00457e-16   |
 | file_1_file_1_g51    | 165.462   | 3.88669        | 0.474563  | 8.19004  | 2.61141e-16   |
 
-They show extremely low p-values indicating that the expression difference is statistically significant, and the log2Fold change show that these genes are expressed 2^4 times more in the heat stressed mosses (except for gene g663 which is expressed 2^4 less). Looking at the histogram for the frequency of different p-values, there is a lot of genes that are expressed differently in the heat stressed samples (low p-value). \
+They show extremely low p-values indicating that the expression difference is statistically significant, and the log2Fold change show that these genes are expressed 2^4 times more in the heat stressed mosses (except for gene g663 which is expressed 2^-4 times (less than control)). Looking at the histogram for the frequency of different p-values, there is a lot of genes that are expressed differently in the heat stressed samples (low p-value). \
 ![](https://github.com/hlovisa4/Genome_Analysis_Master_Course/blob/main/Histogram_expression.png)
 
 Unfortunatly, these were all genes that were not annotated by eggnog-mapper and I was unable to find the function, which could be further examined using homology search. 
